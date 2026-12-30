@@ -10,7 +10,7 @@ import styles from "./Hero.module.css";
 export function Hero() {
   const profileImageSrc = getAssetPath("/images/my_pic111.jpg");
   const agentFeedHref = getAssetPath("/api/agent-feed.json");
-  const { kicker, name, pills, note, paragraphs } = heroContent;
+  const { kicker, name, pills, note, paragraphs, contact } = heroContent;
 
   return (
     <Section className={styles.section}>
@@ -28,6 +28,12 @@ export function Hero() {
               {paragraphs.map((text) => (
                 <p key={text}>{text}</p>
               ))}
+              <p>
+                {contact.intro}{" "}
+                <a href={contact.href} aria-label="Please reach out by email to Shiv Jhalani">
+                  {contact.label}
+                </a>.
+              </p>
             </div>
             <p className={styles.note}>{note}</p>
             <div className={styles.buttonRow}>

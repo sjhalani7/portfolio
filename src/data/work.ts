@@ -2,14 +2,34 @@ import type { ExpandableEntry } from "@/types/experience";
 
 export const workExperience: ExpandableEntry[] = [
   {
+    id: "stripe-2026",
+    title: "Software Engineer",
+    role: "Agentic Commerce",
+    organization: "Stripe",
+    timeframe: "Dec 2026 – Present",
+    location: "Seattle",
+    media: [
+      {
+        src: "/images/stripe.svg",
+        alt: "Stripe logo",
+        variant: "logo",
+      },
+    ],
+    links: [
+      {
+        label: "About Stripe’s Agentic Commerce Suite",
+        href: "https://stripe.com/newsroom/news/agentic-commerce-suite",
+      },
+    ],
+  },
+  {
     id: "inrix-backend-2025",
-    title: "Backend Software Engineer",
-    organization: "INRIX",
-    organizationNote:
-      "INRIX is one of the longest-running traffic intelligence providers, ingesting global mobility data streams.",
-    timeframe: "Aug 2025 – Present",
+    title: "Software Engineer",
+    organization: "INRIX (acquired by Allstate’s Arity)",
+    organizationNote: "Helped integrate mobility data services during the acquisition.",
+    timeframe: "Aug 2025 – Dec 2026",
     summary:
-      "Delivering production mobility data systems across Python, Java, AWS, geospatial data, and AI-native analytics workflows.",
+      "Built production mobility data systems with Python, Java, and AWS for geospatial analysis and AI-native analytics.",
     bullets: [
       "Reduced customer-facing data delivery lag by 57% by migrating critical data pipelines for Trips product",
       "Modernized 200+ production AWS Lambdas, upgrading legacy Python runtimes & standardizing deployments through CI/CD",
@@ -31,8 +51,8 @@ export const workExperience: ExpandableEntry[] = [
     ],
     links: [
       {
-        label: "Talk about my work at INRIX so far",
-        href: "mailto:shivjhalani@gmail.com?subject=INRIX%20work%20so%20far",
+        label: "Talk about my time at INRIX",
+        href: "mailto:shivjhalani@gmail.com?subject=My%20time%20at%20INRIX",
       },
       {
         label: "INRIX Innovation Week Blog Post",

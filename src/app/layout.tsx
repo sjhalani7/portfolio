@@ -17,9 +17,9 @@ const jetBrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Shiv Jhalani",
+  title: "Shiv Jhalani | Software Engineer at Stripe",
   description:
-    "Software Engineer at INRIX. Backend, data, and product-focused engineer building modern software with AI-assisted workflows.",
+    "Shiv Jhalani is a software engineer on Stripe's Agentic Commerce team. Explore his work, projects, and research.",
   themeColor: "#0A0B0C",
   icons: {
     icon: "/favicon.ico",

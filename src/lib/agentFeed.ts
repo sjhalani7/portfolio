@@ -25,7 +25,10 @@ export function buildAgentFeedPayload(options: AgentFeedOptions = {}) {
     hero: {
       kicker: heroContent.kicker,
       name: heroContent.name,
-      paragraphs: heroContent.paragraphs,
+      paragraphs: [
+        ...heroContent.paragraphs,
+        `${heroContent.contact.intro} ${heroContent.contact.label}.`,
+      ],
     },
     now: {
       learning: learningItems,

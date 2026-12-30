@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-09-15T18:49:46.888Z",
+  "generatedAt": "2026-12-30T17:47:01.775Z",
   "site": {
     "owner": "Shiv Jhalani",
     "focusAreas": [
-      "Software Engineer @ INRIX",
+      "Software Engineer, Agentic Commerce at Stripe",
       "Data • Product • AI Systems"
     ],
     "note": "* P.S. I just love using em-dashes, I promise it’s not what it looks like."
@@ -12,10 +12,11 @@
     "kicker": "Hi, I’m",
     "name": "Shiv Jhalani",
     "paragraphs": [
-      "Hi, I’m Shiv Jhalani — a software engineer at INRIX with a strong interest in data, product engineering, and modern AI-driven systems.",
-      "I’m motivated by curiosity and learn best by building: from experimenting with embeddings and search, to prototyping agentic AI systems, to shipping data-heavy features and services in production. I enjoy working with new ideas, new tools, and new technologies, and turning them into real, working products.",
-      "I use modern AI tools as part of my workflow — not as a shortcut, but as leverage. I care about shipping faster, iterating intelligently, and then applying strong fundamentals to make the result correct, reliable, and maintainable.",
-      "What keeps me motivated is how quickly this field evolves. I have a constant need to keep up — new tools, new approaches, new ideas — and I enjoy turning that motion into real projects that solve real problems. I’m always building, always learning, and always looking for the next interesting problem to dive into."
+      "Hi, my name is Shiv Jhalani and I’m a software engineer on Stripe’s Agentic Commerce team. I’m interested in data, product engineering, and AI systems.",
+      "I’m motivated by curiosity and learn best by building, from experimenting with embeddings and search, to prototyping agentic AI systems, to shipping data-heavy features and services in production. I enjoy working with new ideas, new tools, and new technologies, and turning them into real, working products.",
+      "I love using and testing the newest AI tools. They allow me to ship faster, iterate intelligently, and then apply strong fundamentals to make the result correct, reliable, and maintainable.",
+      "What keeps me motivated is how quickly this field evolves. I have a constant need to keep up — new tools, new approaches, new ideas — and I enjoy turning that motion into real projects that solve real problems. I’m always building, always learning, and always looking for the next interesting problem to dive into.",
+      "I’d love to talk. Please reach out."
     ]
   },
   "now": {
@@ -29,20 +30,12 @@
         "note": "Trying to understand where plain docs stop being enough and structured knowledge starts giving agents real leverage."
       },
       {
-        "id": "agentic-commerce-protocol",
-        "title": "Agentic Commerce Protocol (ACP)",
-        "summary": "Documenting how ACP boils down to four merchant-side API calls that publish inventory, receive intents, quote orders, and settle—surprisingly approachable.",
+        "id": "universal-commerce-protocol",
+        "title": "Universal Commerce Protocol (UCP)",
+        "summary": "I’m learning how shopping agents and merchants use UCP to work through checkout.",
         "tag": "Agentic Systems",
-        "updatedAtISO": "2025-01-15T12:00:00.000Z",
-        "note": "Cool realization: the merchant integration really is just four API calls."
-      },
-      {
-        "id": "transformer-black-box",
-        "title": "Transformers, attention, and the LLM black box",
-        "summary": "Getting into the weeds of how the query vector interacts with K and V to reshape a token’s embedding during attention.",
-        "tag": "Deep Learning",
-        "updatedAtISO": "2025-01-14T12:00:00.000Z",
-        "note": "Tracing the Q·K softmax and how the weighted V updates each word."
+        "updatedAtISO": "2026-12-30T12:00:00.000Z",
+        "note": "I’m exploring how an agent discovers which checkout capabilities a merchant supports."
       },
       {
         "id": "x402-machine-payments",
@@ -88,11 +81,11 @@
       }
     ],
     "githubSummary": {
-      "mostActiveHour": "3 PM–4 PM PT",
+      "mostActiveHour": "No activity data yet",
       "languages": "Python, TypeScript, Jupyter Notebook",
-      "focus": "Shipping portfolio",
-      "siteLastUpdated": "Sep 2, 2026",
-      "siteLastChange": "add knowledge wiki learnings"
+      "focus": "Shipping learning projects",
+      "siteLastUpdated": "Sep 30, 2026",
+      "siteLastChange": "update resume"
     },
     "personalityHighlights": [
       {
@@ -144,12 +137,33 @@
   "collections": {
     "workExperience": [
       {
+        "id": "stripe-2026",
+        "title": "Software Engineer",
+        "role": "Agentic Commerce",
+        "organization": "Stripe",
+        "timeframe": "Dec 2026 – Present",
+        "location": "Seattle",
+        "media": [
+          {
+            "src": "/images/stripe.svg",
+            "alt": "Stripe logo",
+            "variant": "logo"
+          }
+        ],
+        "links": [
+          {
+            "label": "About Stripe’s Agentic Commerce Suite",
+            "href": "https://stripe.com/newsroom/news/agentic-commerce-suite"
+          }
+        ]
+      },
+      {
         "id": "inrix-backend-2025",
-        "title": "Backend Software Engineer",
-        "organization": "INRIX",
-        "organizationNote": "INRIX is one of the longest-running traffic intelligence providers, ingesting global mobility data streams.",
-        "timeframe": "Aug 2025 – Present",
-        "summary": "Delivering production mobility data systems across Python, Java, AWS, geospatial data, and AI-native analytics workflows.",
+        "title": "Software Engineer",
+        "organization": "INRIX (acquired by Allstate’s Arity)",
+        "organizationNote": "Helped integrate mobility data services during the acquisition.",
+        "timeframe": "Aug 2025 – Dec 2026",
+        "summary": "Built production mobility data systems with Python, Java, and AWS for geospatial analysis and AI-native analytics.",
         "bullets": [
           "Reduced customer-facing data delivery lag by 57% by migrating critical data pipelines for Trips product",
           "Modernized 200+ production AWS Lambdas, upgrading legacy Python runtimes & standardizing deployments through CI/CD",
@@ -177,8 +191,8 @@
         ],
         "links": [
           {
-            "label": "Talk about my work at INRIX so far",
-            "href": "mailto:shivjhalani@gmail.com?subject=INRIX%20work%20so%20far"
+            "label": "Talk about my time at INRIX",
+            "href": "mailto:shivjhalani@gmail.com?subject=My%20time%20at%20INRIX"
           },
           {
             "label": "INRIX Innovation Week Blog Post",

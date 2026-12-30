@@ -8,7 +8,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Work Experience | Shiv Jhalani",
   description:
-    "Roles, impact, and systems I’ve built across INRIX, Santa Clara, and beyond.",
+    "Shiv Jhalani’s work experience, from INRIX and Santa Clara to his current role as a software engineer on Stripe’s Agentic Commerce team.",
 };
 
 export default function WorkPage() {
@@ -18,7 +18,7 @@ export default function WorkPage() {
         <PageHeader
           kicker="Work"
           title="Work Experience"
-          description="Full-time roles, internships, and the operating habits I’ve built for shipping backend + data products with confidence."
+          description="I’m a software engineer on Stripe’s Agentic Commerce team. My previous roles include work at INRIX and Santa Clara."
         />
         <ExpandableList items={workExperience} />
       </Container>

@@ -8,20 +8,12 @@
     "note": "Trying to understand where plain docs stop being enough and structured knowledge starts giving agents real leverage."
   },
   {
-    "id": "agentic-commerce-protocol",
-    "title": "Agentic Commerce Protocol (ACP)",
-    "summary": "Documenting how ACP boils down to four merchant-side API calls that publish inventory, receive intents, quote orders, and settle—surprisingly approachable.",
+    "id": "universal-commerce-protocol",
+    "title": "Universal Commerce Protocol (UCP)",
+    "summary": "I’m learning how shopping agents and merchants use UCP to work through checkout.",
     "tag": "Agentic Systems",
-    "updatedAtISO": "2025-01-15T12:00:00.000Z",
-    "note": "Cool realization: the merchant integration really is just four API calls."
-  },
-  {
-    "id": "transformer-black-box",
-    "title": "Transformers, attention, and the LLM black box",
-    "summary": "Getting into the weeds of how the query vector interacts with K and V to reshape a token’s embedding during attention.",
-    "tag": "Deep Learning",
-    "updatedAtISO": "2025-01-14T12:00:00.000Z",
-    "note": "Tracing the Q·K softmax and how the weighted V updates each word."
+    "updatedAtISO": "2026-12-30T12:00:00.000Z",
+    "note": "I’m exploring how an agent discovers which checkout capabilities a merchant supports."
   },
   {
     "id": "x402-machine-payments",
